@@ -1,0 +1,11 @@
+{
+  "application_id": "tv.family.live",
+  "version_code": 42059,
+  "version_name": "0.6.59",
+  "min_sdk": 23,
+  "distribution": "licensed",
+  "apk_name": "FamilyTV-0.6.59.apk",
+  "apk_url": "FamilyTV-0.6.59.apk",
+  "sha256": "8824ba6d9092bffb19d18191fb9701d849446cf9c388626653b216948929075b",
+  "notes": "家看电视 0.6.59 授权版更新"
+}
